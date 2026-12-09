@@ -9,7 +9,7 @@ buttons.forEach((btn) => {
       btn.querySelector(".color").classList.remove("selected");
     });
 
-    const button = e.target;
+    const button = e.currentTarget;
     const id = button.getAttribute("id");
     button.querySelector(".color").classList.add("selected");
     image.classList.add("changing");
