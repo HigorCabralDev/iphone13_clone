@@ -37,21 +37,21 @@ header nav {
   color: #fff;
 }
 
-#botton-header {
+#bottom-header {
   font-size: 0.8rem;
   padding: 1rem;
   border-radius: 1px solid #ccc;
 }
 
-#botton-header h3 {
+#bottom-header h3 {
   font-size: 1.2rem;
 }
 
-#botton-header a {
+#bottom-header a {
   color: #333;
 }
 
-#botton-header-inner {
+#bottom-header-inner {
   max-width: 1000px;
   margin: 0 auto;
   display: flex;
@@ -59,11 +59,11 @@ header nav {
   align-items: center;
 }
 
-#botton-header-inner a {
+#bottom-header-inner a {
   margin: 0 0.5rem;
 }
 
-#botton-header-inner .btn,
+#bottom-header-inner .btn,
 .btn {
   background-color: #0071e3;
   border-radius: 10rem;
@@ -187,3 +187,30 @@ header nav {
   outline: 2px solid #43a1ff;
 }
 
+/* Mobile */
+@media (max-width: 480px) {
+  #navbar li {
+    display: none;
+  }
+
+  #navbar #logo {
+    display: flex;
+  }
+
+  #bottom-header-links a {
+    display: none;
+  }
+
+  #bottom-header-links .btn {
+    display: flex;
+  }
+
+  #main-content {
+    padding: 2rem;
+    overflow: hidden;
+  }
+
+  #main-content #subtitle {
+    font-size: 3rem;
+  }
+}
