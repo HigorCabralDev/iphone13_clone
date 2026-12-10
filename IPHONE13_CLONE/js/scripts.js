@@ -3,8 +3,6 @@ const image = document.querySelector("#product-image");
 
 buttons.forEach((btn) => {
   btn.addEventListener("click", (e) => {
-    console.log(e);
-
     buttons.forEach((btn) => {
       btn.querySelector(".color").classList.remove("selected");
     });
@@ -16,7 +14,7 @@ buttons.forEach((btn) => {
     image.setAttribute("src", `img/iphone_${id}.jpg`);
 
     setTimeout(() => {
-      image.classList.toggle("changing");
+      image.classList.remove("changing");
     }, 200);
   });
 });
